@@ -1,0 +1,14 @@
+{
+    "device":"auto",
+    "model":"kani-tts-370m",
+    "idle_timeout_minutes":5,
+    "check_vram":true,
+    "min_vram_mb":null,
+    "min_ram_mb":8000,
+    "language":null,
+    "speaker":"katie",
+    "output_format":"wav",
+    "log_verbosity":2,
+    "output_dir":"/absolute/path/to/tts/output",
+    "play_audio":true
+}

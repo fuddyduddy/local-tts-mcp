@@ -1,0 +1,2 @@
+# Ensure shell scripts use LF on all platforms (avoids "command not found" on macOS/Linux when edited on Windows)
+*.sh text eol=lf

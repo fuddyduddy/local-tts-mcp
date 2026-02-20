@@ -1,0 +1,743 @@
+[2026-02-18 17:35:49.868647] INFO __main__: text_to_speech succeeded: size_bytes=680948, saved to /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/output/tts_20260218_173549_868223.wav
+[2026-02-18 17:37:23.961161] INFO mcp_kani_tts.backend: Unloading TTS model on shutdown (secure exit).
+[2026-02-18 17:46:18.947481] INFO __main__: Debug logging to file: /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/mcp_kani_tts_debug.txt
+[2026-02-18 17:46:18.952389] INFO __main__: Kani TTS MCP server starting.
+[2026-02-18 17:46:30.436362] INFO __main__: TTS input (raw), length=39: 今日は寒いですね。安全に過ごしていただけるように、心を込めてお祈りしています。
+[2026-02-18 17:46:30.436601] INFO __main__: TTS input (after_unicode_escape), length=39: 今日は寒いですね。安全に過ごしていただけるように、心を込めてお祈りしています。
+[NeMo W 2026-02-18 17:46:37 nemo_logging:405] Megatron num_microbatches_calculator not found, using Apex version.
+[NeMo W 2026-02-18 17:46:38 nemo_logging:405] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    dataset:
+      dataset_type: tarred_vocoder
+      dataset_args:
+        dataset_meta:
+          mls_english:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/tarred_audio/train_manifest.json
+            tar_filepath: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/tarred_audio/audio_{0..1999}.tar
+          cv:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/tarred_audio/train_manifest.json
+            tar_filepath: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/tarred_audio/audio_{0..279}.tar
+        sample_rate: 22050
+        n_samples: 24696
+        min_duration: 0.4
+        max_duration: null
+        shard_strategy: replicate
+        sample_type: weighted_random
+        sample_args:
+          batch_size: 32
+          steps_per_epoch: 1000
+          dataset_weights:
+          - 0.75
+          - 0.25
+        shuffle_n: 10000
+    dataloader_params:
+      batch_size: 32
+      drop_last: true
+      num_workers: 4
+    
+[NeMo W 2026-02-18 17:46:38 nemo_logging:405] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    dataset:
+      dataset_type: vocoder
+      dataset_args:
+        sample_rate: 22050
+        n_samples: null
+        min_duration: null
+        max_duration: null
+        trunc_duration: 10.0
+        dataset_meta:
+          mls_english:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/val_manifest_unseen.json
+            audio_dir: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/audio_22khz
+          cv:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/val_manifest.json
+            audio_dir: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/audio_22khz
+    dataloader_params:
+      batch_size: 4
+      num_workers: 2
+    
+[2026-02-18 17:47:18.807921] INFO __main__: text_to_speech succeeded: size_bytes=388124, saved to /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/output/tts_20260218_174718_807559.wav
+[2026-02-18 17:52:13.984444] INFO __main__: TTS input (raw), length=47: 今日の予定はありますか？寒い日なので、ゆっくりと過ごされることをおすすめします。お気をつけて！
+[2026-02-18 17:52:13.985672] INFO __main__: TTS input (after_unicode_escape), length=47: 今日の予定はありますか？寒い日なので、ゆっくりと過ごされることをおすすめします。お気をつけて！
+[NeMo W 2026-02-18 17:52:15 nemo_logging:405] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    dataset:
+      dataset_type: tarred_vocoder
+      dataset_args:
+        dataset_meta:
+          mls_english:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/tarred_audio/train_manifest.json
+            tar_filepath: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/tarred_audio/audio_{0..1999}.tar
+          cv:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/tarred_audio/train_manifest.json
+            tar_filepath: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/tarred_audio/audio_{0..279}.tar
+        sample_rate: 22050
+        n_samples: 24696
+        min_duration: 0.4
+        max_duration: null
+        shard_strategy: replicate
+        sample_type: weighted_random
+        sample_args:
+          batch_size: 32
+          steps_per_epoch: 1000
+          dataset_weights:
+          - 0.75
+          - 0.25
+        shuffle_n: 10000
+    dataloader_params:
+      batch_size: 32
+      drop_last: true
+      num_workers: 4
+    
+[NeMo W 2026-02-18 17:52:15 nemo_logging:405] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    dataset:
+      dataset_type: vocoder
+      dataset_args:
+        sample_rate: 22050
+        n_samples: null
+        min_duration: null
+        max_duration: null
+        trunc_duration: 10.0
+        dataset_meta:
+          mls_english:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/val_manifest_unseen.json
+            audio_dir: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/audio_22khz
+          cv:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/val_manifest.json
+            audio_dir: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/audio_22khz
+    dataloader_params:
+      batch_size: 4
+      num_workers: 2
+    
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 101, in __init__
+    logging.info('Vector quantizer does not support commit loss.')
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'Vector quantizer does not support commit loss.'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 119, in __init__
+    self.mel_loss_fn = MultiResolutionMelLoss(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/losses/audio_codec_loss.py", line 133, in __init__
+    mel_feature = FilterbankFeatures(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 306, in __init__
+    logging.info(f"PADDING: {pad_to}")
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'PADDING: 1'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 119, in __init__
+    self.mel_loss_fn = MultiResolutionMelLoss(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/losses/audio_codec_loss.py", line 133, in __init__
+    mel_feature = FilterbankFeatures(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 306, in __init__
+    logging.info(f"PADDING: {pad_to}")
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'PADDING: 1'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 119, in __init__
+    self.mel_loss_fn = MultiResolutionMelLoss(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/losses/audio_codec_loss.py", line 133, in __init__
+    mel_feature = FilterbankFeatures(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 306, in __init__
+    logging.info(f"PADDING: {pad_to}")
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'PADDING: 1'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 119, in __init__
+    self.mel_loss_fn = MultiResolutionMelLoss(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/losses/audio_codec_loss.py", line 133, in __init__
+    mel_feature = FilterbankFeatures(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 306, in __init__
+    logging.info(f"PADDING: {pad_to}")
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'PADDING: 1'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 119, in __init__
+    self.mel_loss_fn = MultiResolutionMelLoss(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/losses/audio_codec_loss.py", line 133, in __init__
+    mel_feature = FilterbankFeatures(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 306, in __init__
+    logging.info(f"PADDING: {pad_to}")
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'PADDING: 1'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 269, in restore_from
+    loaded_params = self.load_config_and_state_dict(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 190, in load_config_and_state_dict
+    instance = calling_cls.from_config_dict(config=conf, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 626, in from_config_dict
+    instance = imported_cls(cfg=config, trainer=trainer)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/models/audio_codec.py", line 119, in __init__
+    self.mel_loss_fn = MultiResolutionMelLoss(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/tts/losses/audio_codec_loss.py", line 133, in __init__
+    mel_feature = FilterbankFeatures(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/collections/asr/parts/preprocessing/features.py", line 306, in __init__
+    logging.info(f"PADDING: {pad_to}")
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'PADDING: 1'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/logging/__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/wandb/sdk/lib/console_capture.py", line 173, in write_with_callbacks
+    n = orig_write(s)
+        ^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Call stack:
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 270, in <module>
+    main()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 266, in main
+    mcp.run(transport=transport)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 296, in run
+    anyio.run(self.run_stdio_async)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 77, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2342, in run
+    return runner.run(wrapper())
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+[2026-02-18 17:52:46.236617] INFO __main__: text_to_speech succeeded: size_bytes=479852, saved to /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/output/tts_20260218_175246_235993.wav
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+    await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 763, in _handle_request
+    response = await handler(req)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 535, in handler
+    results = await func(tool_name, arguments)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/server.py", line 346, in call_tool
+    return await self._tool_manager.call_tool(name, arguments, context=context, convert_result=True)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/tool_manager.py", line 93, in call_tool
+    return await tool.run(arguments, context=context, convert_result=convert_result)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/tools/base.py", line 101, in run
+    result = await self.fn_metadata.call_fn_with_arg_validation(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/mcp/server/fastmcp/utilities/func_metadata.py", line 95, in call_fn_with_arg_validation
+    return fn(**arguments_parsed_dict)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/server.py", line 190, in text_to_speech
+    wav_bytes, err = _backend.synthesize(text)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 254, in synthesize
+    ok, err = self.ensure_loaded()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 181, in ensure_loaded
+    self._model_holder = self._load_kani_370m(device, model_id)
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/src/mcp_kani_tts/backend.py", line 225, in _load_kani_370m
+    codec = AudioCodecModel.from_pretrained(CODEC_MODEL_ID).eval()
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/common.py", line 885, in from_pretrained
+    instance = class_.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/classes/modelPT.py", line 501, in restore_from
+    instance = cls._save_restore_connector.restore_from(
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/core/connectors/save_restore_connector.py", line 284, in restore_from
+    logging.info(f'Model {instance.__class__.__name__} was successfully restored from {restore_path}.')
+  File "/Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/venv/lib/python3.11/site-packages/nemo/utils/nemo_logging.py", line 393, in info
+    self._logger._log(Logger.INFO, msg, args, **kwargs)
+Message: 'Model AudioCodecModel was successfully restored from /Users/fuddyduddy/.cache/huggingface/hub/models--nvidia--nemo-nano-codec-22khz-0.6kbps-12.5fps/snapshots/5c8e22ed763c14d81337fbe6ca74062f3d10f7e5/nemo-nano-codec-22khz-0.6kbps-12.5fps.nemo.'
+Arguments: ()
+[2026-02-20 22:21:16.535921] INFO __main__: Debug logging to file: /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/mcp_kani_tts_debug.txt
+[2026-02-20 22:21:16.540480] INFO __main__: Kani TTS MCP server starting.
+[2026-02-20 22:23:52.141418] INFO __main__: Debug logging to file: /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/mcp_kani_tts_debug.txt
+[2026-02-20 22:23:52.145850] INFO __main__: Kani TTS MCP server starting.
+[2026-02-20 22:26:39.550149] INFO __main__: TTS input (raw), length=35: こんにちは、お元気ですか？とても嬉しいです！お会いできて嬉しいです 😊
+[2026-02-20 22:26:39.550348] INFO __main__: TTS input (after_unicode_escape), length=35: こんにちは、お元気ですか？とても嬉しいです！お会いできて嬉しいです 😊
+[NeMo W 2026-02-20 22:26:49 nemo_logging:405] Megatron num_microbatches_calculator not found, using Apex version.
+[NeMo W 2026-02-20 22:26:51 nemo_logging:405] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    dataset:
+      dataset_type: tarred_vocoder
+      dataset_args:
+        dataset_meta:
+          mls_english:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/tarred_audio/train_manifest.json
+            tar_filepath: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/tarred_audio/audio_{0..1999}.tar
+          cv:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/tarred_audio/train_manifest.json
+            tar_filepath: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/tarred_audio/audio_{0..279}.tar
+        sample_rate: 22050
+        n_samples: 24696
+        min_duration: 0.4
+        max_duration: null
+        shard_strategy: replicate
+        sample_type: weighted_random
+        sample_args:
+          batch_size: 32
+          steps_per_epoch: 1000
+          dataset_weights:
+          - 0.75
+          - 0.25
+        shuffle_n: 10000
+    dataloader_params:
+      batch_size: 32
+      drop_last: true
+      num_workers: 4
+    
+[NeMo W 2026-02-20 22:26:51 nemo_logging:405] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    dataset:
+      dataset_type: vocoder
+      dataset_args:
+        sample_rate: 22050
+        n_samples: null
+        min_duration: null
+        max_duration: null
+        trunc_duration: 10.0
+        dataset_meta:
+          mls_english:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/val_manifest_unseen.json
+            audio_dir: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/mls_english/filtered_22khz/audio_22khz
+          cv:
+            manifest_path: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/val_manifest.json
+            audio_dir: /lustre/fsw/portfolios/llmservice/projects/llmservice_nemo_speechlm/data/TTS/commonvoice13/22khz/audio_22khz
+    dataloader_params:
+      batch_size: 4
+      num_workers: 2
+    
+[2026-02-20 22:27:36.922086] INFO __main__: text_to_speech succeeded: size_bytes=412820, saved to /Users/fuddyduddy/Projects/MCP_test_TTS_handy_for_jan/mcp_kani_tts/output/tts_20260220_222736_921752.wav
+[2026-02-20 22:28:18.351059] INFO mcp_kani_tts.backend: Unloading TTS model on shutdown (secure exit).

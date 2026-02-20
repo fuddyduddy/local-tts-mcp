@@ -1,0 +1,16 @@
+{
+  "local_tts_mcp": {
+    "active": false,
+    "args": [
+      "-m",
+      "local_tts_mcp.server"
+    ],
+    "command": "C:\\PATH\\TO\\local_tts_mcp\\venv\\Scripts\\python.exe",
+    "env": {
+      "MCP_KANI_TTS_CONFIG_PATH": "C:\\PATH\\TO\\local_tts_mcp\\settings.json"
+      "MCP_KANI_TTS_DEBUG_LOG": "C:\\PATH\\TO\\local_tts_mcp\\output_logs.txt",
+      "MCP_KANI_TTS_OFFLINE": "1"
+    },
+    "type": "stdio"
+  }
+}
